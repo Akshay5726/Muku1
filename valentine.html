@@ -115,11 +115,6 @@ button{
 
 <body>
 
-<!-- Ishqa Ve vibe music -->
-<audio id="music" loop>
-  <source src="https://cdn.pixabay.com/audio/2023/03/14/audio_9e5c9d4c5a.mp3">
-</audio>
-
 <div class="container" id="proposal">
   <h1>MUSKAN, WILL YOU BE MY VALENTINE? 💖</h1>
   <div class="buttons">
@@ -187,7 +182,6 @@ function fireworks(){
 document.getElementById("yes").onclick=()=>{
   document.getElementById("proposal").style.display="none";
   document.getElementById("celebrate").style.display="flex";
-  document.getElementById("music").play();
   heartBurst();
   fireworks();
 };
